@@ -43,9 +43,9 @@ Everything lives at **[davidasaolu.dev](https://davidasaolu.dev)**.
 ### ▶️ Latest videos
 
 <!-- VIDEOS:START -->
-- [I Built a Linktree Clone with Next.js & Firebase](https://www.youtube.com/watch?v=chkiZmkS470)<br /><sub>Dec 2026 · 15 views</sub>
+- [I Built a Linktree Clone with Next.js & Firebase](https://www.youtube.com/watch?v=chkiZmkS470)<br /><sub>Dec 2026 · 23 views</sub>
 - [I Built an Eventbrite Clone with Next.js 16 & Firebase](https://www.youtube.com/watch?v=RWVxvUr5mzY)<br /><sub>Dec 2026 · 33 views</sub>
-- [I Built a Next.js Invoice App That Emails PDFs](https://www.youtube.com/watch?v=_whyYN7O6EQ)<br /><sub>Nov 2026 · 154 views</sub>
+- [I Built a Next.js Invoice App That Emails PDFs](https://www.youtube.com/watch?v=_whyYN7O6EQ)<br /><sub>Nov 2026 · 156 views</sub>
 - [Build a Google Docs-Style Collaborative Editor with Nextjs Stream, and QuillJS](https://www.youtube.com/watch?v=UxszD2grJ5M)<br /><sub>Nov 2025 · 57 views</sub>
 <!-- VIDEOS:END -->
 
