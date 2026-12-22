@@ -111,6 +111,37 @@ Everything lives at **[davidasaolu.dev](https://davidasaolu.dev)**.
   </tr>
 </table>
 
+### 🔬 Computer vision research
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dha-stix/brain-mri-tumour-segmentation"><img src="assets/research/brain-mri.jpg" alt="An MRI slice beside the U-Net’s tumour outline" /></a>
+      <br /><b><a href="https://github.com/dha-stix/brain-mri-tumour-segmentation">Brain tumour segmentation</a></b>
+      <br /><sub>Classic methods vs U-Net on MRI. Mean Dice 0.80 on unseen patients.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dha-stix/chest-xray-pneumonia-trustworthy"><img src="assets/research/chest-xray.jpg" alt="A chest X-ray beside a noisy version of it" /></a>
+      <br /><b><a href="https://github.com/dha-stix/chest-xray-pneumonia-trustworthy">Can a pneumonia classifier be trusted?</a></b>
+      <br /><sub>0.987 AUC, then stress-tested for shortcuts and image quality.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dha-stix/clip-medical-zero-shot"><img src="assets/research/clip-medical.jpg" alt="Chart comparing CLIP and BiomedCLIP on brain tumour types" /></a>
+      <br /><b><a href="https://github.com/dha-stix/clip-medical-zero-shot">Can general AI read medical images?</a></b>
+      <br /><sub>CLIP vs BiomedCLIP. On tumour types: chance level vs 0.84 AUC.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dha-stix/blood-cell-counter"><img src="assets/research/blood-cells.jpg" alt="A blood smear beside its separated, coloured cells" /></a>
+      <br /><b><a href="https://github.com/dha-stix/blood-cell-counter">Blood cell counter</a></b>
+      <br /><sub>Counting cells with classic image processing, no deep learning.</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>[All research →](https://davidasaolu.dev/research)</sub>
+
 ### 🧰 Tools I reach for
 
 <a href="https://davidasaolu.dev/software"><img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,tailwind,firebase,supabase,postgres,python,pytorch,opencv,vercel&perline=12" alt="Next.js, React, TypeScript, Node.js, Tailwind CSS, Firebase, Supabase, PostgreSQL, Python, PyTorch, OpenCV, Vercel" /></a>
