@@ -8,7 +8,12 @@ const esc = (s) => s.replace(/([\[\]|*_`])/g, "\\$1");
 
 const res = await fetch("https://davidasaolu.dev/api/latest", { headers: { "User-Agent": "dha-stix README updater" } });
 if (!res.ok) throw new Error(`davidasaolu.dev/api/latest answered ${res.status}`);
-const { articles, videos } = await res.json();
+const { generatedAt, articles, videos } = await res.json();
+
+// Never publish an out-of-date copy: fail the run and leave the README alone.
+const age = Date.now() - Date.parse(generatedAt);
+console.log(`Feed built ${generatedAt} (cache: ${res.headers.get("x-vercel-cache")}); newest article ${articles[0]?.date}, newest video ${videos[0]?.date}`);
+if (!(age < 60 * 60 * 1000)) throw new Error("The feed is out of date, so the README was not changed");
 
 const writing = articles.map((a) => `- [${esc(a.title)}](${a.url})<br /><sub>${SOURCE[a.source] ?? a.source} · ${month(a.date)}</sub>`);
 const watching = videos.map(
